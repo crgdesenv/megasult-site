@@ -378,9 +378,11 @@
       }
 
       // Outlook ignora white-space: nowrap; &nbsp; impede a quebra do nome da cidade.
+      // Fonte 11px: com "Francisco Beltrão - PR" na lista, os três escritórios a 12px
+      // passam da largura da coluna (~305px) e quebram depois do hífen.
       function escritorio(c, ultimo) {
         return `
-              <td align="center" valign="top" style="padding: 8px ${ultimo ? 0 : "14px"} 0 0; border-top: 1px solid #d5dbe1; ${font} font-size: 12px; ${lh(15)} color: #555555">
+              <td align="center" valign="top" style="padding: 8px ${ultimo ? 0 : "14px"} 0 0; border-top: 1px solid #d5dbe1; ${font} font-size: 11px; ${lh(14)} color: #555555; white-space: nowrap">
                 <b style="color: #2c4d69">${nbsp(c.nome)}</b><br />${telefone(c.tel, "#555555")}
               </td>`;
       }
