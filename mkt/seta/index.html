@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seta ERP para lojas de calçados | Megasult</title>
+<meta name="description" content="Agende uma demonstração do Seta, o ERP especialista em varejo calçadista. Compras, estoque por grade, PDV, crediário e IA. Megasult, franquia autorizada Linx e TOTVS no PR e em SC.">
+<!-- GA4: confirme o ID da propriedade antes de publicar (ou troque por GTM) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CKXV8R6DXY"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CKXV8R6DXY');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero-loja.webp">
+<style>
+body{margin:0;background:#06131D}
+*{box-sizing:border-box}
+a{color:#22D3EE}a:hover{color:#67E8F9}
+.hero{background-image:linear-gradient(90deg,rgba(6,19,29,.96) 0%,rgba(6,19,29,.86) 45%,rgba(6,19,29,.55) 100%),url(assets/hero-loja.webp);background-size:cover;background-position:center}
+.final{background-image:linear-gradient(180deg,rgba(6,19,29,.9),rgba(6,19,29,.94)),url(assets/vitrine.webp);background-size:cover;background-position:center}
+.btn{transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px rgba(34,211,238,.35)}
+.field{transition:border-color .15s ease}
+.field:focus{outline:none;border-color:#22D3EE;box-shadow:0 0 0 3px rgba(34,211,238,.25)}
+.tab{transition:background .15s ease,color .15s ease}
+.tab:hover{background:rgba(34,211,238,.12)}
+.card{transition:border-color .2s ease,transform .2s ease}
+.card:hover{border-color:rgba(34,211,238,.6);transform:translateY(-2px)}
+.iadots span{width:8px;height:8px;border-radius:999px;background:#9CA3AF;display:block;animation:iaDot 1s infinite ease-in-out}
+.iadots span:nth-child(2){animation-delay:.15s}.iadots span:nth-child(3){animation-delay:.3s}
+@keyframes iaDot{0%,80%,100%{opacity:.3;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}
+.iafade{animation:iaFade .45s ease both}
+@keyframes iaFade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.iabar{transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.iacaret{display:inline-block;width:2px;height:18px;background:#6D28D9;margin-left:2px;animation:iaBlink 1s steps(1) infinite}
+@keyframes iaBlink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.iadots span,.iafade,.iacaret{animation:none}.iabar{transition:none}}
+.wafloat{transition:transform .15s ease}.wafloat:hover{transform:scale(1.06)}
+@media (max-width:760px){.navcta{display:none !important}.h1{font-size:38px !important}.h2{font-size:30px !important}.stat{font-size:36px !important}}
+
+.tabbtn{min-height:48px;padding:12px 20px;border-radius:999px;font-family:inherit;font-size:15px;font-weight:600;cursor:pointer;background:transparent;color:#C9D6DE;border:1px solid rgba(255,255,255,.18);transition:background .15s ease,color .15s ease}
+.tabbtn:hover{background:rgba(34,211,238,.12)}
+.tabbtn.is-on{background:#22D3EE;color:#06131D;border-color:#22D3EE;font-weight:700}
+.iachip{min-height:44px;background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.35);color:#CFF7FD;font-family:inherit;font-size:15px;font-weight:500;padding:10px 16px;border-radius:999px;cursor:pointer}
+.iachip:hover{background:rgba(34,211,238,.18)}
+.iachip.is-on{background:#22D3EE;border-color:#22D3EE;color:#06131D;font-weight:600}
+#modImg{transition:opacity .2s ease}
+.faq{background:#0D2636;border:1px solid rgba(255,255,255,.08);border-radius:14px}
+.faq summary{list-style:none;min-height:64px;color:#FFFFFF;font-size:18px;font-weight:600;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faqicon::before{content:"+";color:#22D3EE;font-size:24px;font-weight:400}
+.faq[open] .faqicon::before{content:"\2212"}
+.faq p{margin:0;padding:0 24px 22px;font-size:16px;line-height:1.6;color:#B4C3CC}
+#leadOk:not([hidden]){display:flex}
+.lead-erro{display:none;color:#B42318;font-size:13px;font-weight:500;margin-top:2px}
+.lead-invalido .lead-erro{display:block}
+.lead-invalido input{border-color:#B42318 !important}
+html{scroll-behavior:smooth}
+[hidden]{display:none !important}
+@media (max-width:760px){header nav{display:none !important}}
+section[id]{scroll-margin-top:80px}
+</style>
+</head>
+<body>
+<div style="font-family:Inter,system-ui,sans-serif;color:#E6EEF3;background:#06131D;width:100%">
+
+<!-- NAV -->
+<header style="position:sticky;top:0;z-index:20;background:rgba(6,19,29,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)">
+<div style="max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+<div style="display:flex;align-items:center;gap:20px">
+<img src="assets/logo-megasult.png" alt="Megasult" style="height:34px;width:auto;display:block">
+<span style="width:1px;height:24px;background:rgba(255,255,255,.2)"></span>
+<img src="assets/logo-setadigital-branco.svg" alt="Linx SetaDigital" style="height:34px;width:auto;display:block">
+<span style="font-size:11px;font-weight:500;color:#8FA3AF">Franquia autorizada Linx e TOTVS</span>
+</div>
+<nav style="display:flex;align-items:center;gap:24px;flex-wrap:wrap;font-size:15px;font-weight:500">
+<a href="#solucoes" style="color:#C9D6DE;text-decoration:none">Soluções</a>
+<a href="#seta-ia" style="color:#C9D6DE;text-decoration:none">Seta IA</a>
+<a href="#faq" style="color:#C9D6DE;text-decoration:none">Dúvidas</a>
+<a href="#demo" class="btn navcta" style="background:#22D3EE;color:#06131D;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center">Agendar demonstração</a>
+</nav>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="demo" style="padding:72px 24px 88px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:24px">
+<span style="align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:rgba(139,61,255,.22);border:1px solid rgba(167,119,255,.5);color:#E4D6FF;font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px">ERP especialista em varejo calçadista</span>
+<h1 class="h1" style="margin:0;font-size:56px;line-height:1.06;font-weight:800;letter-spacing:-0.02em;color:#FFFFFF">Imagine o futuro da gestão da sua loja com o <span style="color:#22D3EE">ERP líder do varejo calçadista.</span></h1>
+<p style="margin:0;font-size:20px;line-height:1.55;color:#C9D6DE;max-width:560px">Compras, estoque por grade, PDV, crediário e inteligência artificial em uma única plataforma, criada dentro de uma loja de calçados de verdade.</p>
+<ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;font-size:17px;color:#E6EEF3">
+<li style="display:flex;gap:12px;align-items:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>Menos ruptura de grade e menos estoque parado</li>
+<li style="display:flex;gap:12px;align-items:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>Vendas finalizadas em menos de 20 segundos no caixa</li>
+<li style="display:flex;gap:12px;align-items:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>Pergunte ao Seta IA e receba a resposta com gráfico</li>
+</ul>
+<a href="https://wa.me/5541991491161?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Megasult%20e%20quero%20conhecer%20o%20Seta." target="_blank" rel="noopener" class="js-wa" data-origem="hero" style="align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 20px;border-radius:999px;border:1px solid rgba(74,222,128,.6);color:#FFFFFF;text-decoration:none;font-size:16px;font-weight:600;background:rgba(37,211,102,.12)"><span style="color:#4ADE80;display:flex"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"></path></svg></span>Prefere conversar agora? Chame no WhatsApp</a>
+</div>
+
+<!-- FORM -->
+<div style="flex:1 1 380px;min-width:0;max-width:460px;background:#FFFFFF;color:#0B1F2C;border-radius:20px;padding:32px;box-shadow:0 30px 80px rgba(0,0,0,.45)">
+<form id="formLead" novalidate style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<h2 style="margin:0;font-size:24px;font-weight:800;color:#0B1F2C">Agende uma demonstração</h2>
+<p style="margin:0;font-size:15px;color:#4A5B66;line-height:1.5">Veja o SetaDigital funcionando com a realidade da sua loja. Sem compromisso.</p>
+</div>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#23343F">Nome da loja<input class="field" required="" name="loja" type="text" autocomplete="organization" placeholder="Nome da sua loja" style="height:48px;border:1px solid #C5D0D7;border-radius:10px;padding:0 14px;font-size:16px;font-family:inherit;color:#0B1F2C;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#23343F">CNPJ<input class="field" required="" name="cnpj" type="text" inputmode="numeric" placeholder="00.000.000/0000-00" style="height:48px;border:1px solid #C5D0D7;border-radius:10px;padding:0 14px;font-size:16px;font-family:inherit;color:#0B1F2C;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#23343F">WhatsApp<input class="field" required="" name="whatsapp" type="tel" inputmode="numeric" autocomplete="tel" placeholder="(00) 00000-0000" style="height:48px;border:1px solid #C5D0D7;border-radius:10px;padding:0 14px;font-size:16px;font-family:inherit;color:#0B1F2C;width:100%"></label>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<button type="submit" class="btn" style="height:56px;border:0;border-radius:12px;background:#22D3EE;color:#06131D;font-size:17px;font-weight:800;font-family:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px">Quero ver o SetaDigital na prática<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+<p style="margin:0;font-size:13px;color:#5A6B76;display:flex;gap:8px;align-items:center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5A6B76" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Seus dados estão seguros. Um consultor da Megasult entra em contato.</p>
+</form>
+<div id="leadOk" hidden style="flex-direction:column;gap:16px;align-items:flex-start;padding:24px 0">
+<span style="width:56px;height:56px;border-radius:999px;background:#DDF8FD;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0891B2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
+<h2 style="margin:0;font-size:26px;font-weight:800;color:#0B1F2C">Recebemos seu contato!</h2>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#4A5B66">Em breve um consultor da Megasult vai falar com você pelo WhatsApp para entender sua operação e agendar a demonstração.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- NÚMEROS -->
+<section style="background:#0B2233;border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06);padding:48px 24px">
+<div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;text-align:center">
+<div style="display:flex;flex-direction:column;gap:6px"><span class="stat" style="font-size:48px;font-weight:800;color:#22D3EE;letter-spacing:-0.02em">+4.400</span><span style="font-size:15px;color:#B4C3CC">lojas ativas</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><span class="stat" style="font-size:48px;font-weight:800;color:#22D3EE;letter-spacing:-0.02em">+14 bi</span><span style="font-size:15px;color:#B4C3CC">em GMV em 2025</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><span class="stat" style="font-size:48px;font-weight:800;color:#22D3EE;letter-spacing:-0.02em">+40 mi</span><span style="font-size:15px;color:#B4C3CC">tickets em 2025</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><span class="stat" style="font-size:48px;font-weight:800;color:#22D3EE;letter-spacing:-0.02em">+102 mi</span><span style="font-size:15px;color:#B4C3CC">peças movimentadas em 2025</span></div>
+</div>
+</section>
+
+<!-- LOGOS -->
+<section style="background:#FFFFFF;padding:56px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:28px;align-items:center">
+<p style="margin:0;font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4A5B66;text-align:center">Marcas que já vendem mais com o SetaDigital</p>
+<img loading="lazy" src="assets/clientes-logos.webp" alt="Clientes SetaDigital: Arezzo, Schutz, Anacapri, Fiever, Vans, Sapato Show, Pittol, Melissa, Converse, Karsten, Petite Jolie, Esposende, Top Fama e outras" style="width:100%;max-width:1100px;height:auto;display:block">
+</div>
+</section>
+
+<!-- DORES -->
+<section style="padding:96px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:16px;max-width:760px">
+<span style="font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#22D3EE">Os desafios do lojista</span>
+<h2 class="h2" style="margin:0;font-size:42px;line-height:1.12;font-weight:800;color:#FFFFFF;letter-spacing:-0.02em">Ganhar dinheiro vendendo calçados tem desafios que só o Seta resolve.</h2>
+<p style="margin:0;font-size:18px;line-height:1.6;color:#B4C3CC">Uma decisão errada de compra ou de grade pesa direto nas vendas, na margem e no capital de giro.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px">
+
+<div class="card" style="background:#0D2636;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:13px;font-weight:700;color:#A78BFA;letter-spacing:.06em">01</span>
+<h3 style="margin:0;font-size:20px;font-weight:700;color:#FFFFFF">Planejar compra com dados</h3>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#B4C3CC">Comprar pelo giro, pela curva ABC e pela demanda real, e não por percepção.</p>
+</div>
+
+<div class="card" style="background:#0D2636;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:13px;font-weight:700;color:#A78BFA;letter-spacing:.06em">02</span>
+<h3 style="margin:0;font-size:20px;font-weight:700;color:#FFFFFF">Evitar ruptura de grade</h3>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#B4C3CC">Ter o modelo na numeração que o cliente pede, na hora em que ele pede.</p>
+</div>
+
+<div class="card" style="background:#0D2636;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:13px;font-weight:700;color:#A78BFA;letter-spacing:.06em">03</span>
+<h3 style="margin:0;font-size:20px;font-weight:700;color:#FFFFFF">Vender com markup cheio</h3>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#B4C3CC">Comprar certo para não precisar queimar estoque parado em liquidação.</p>
+</div>
+
+<div class="card" style="background:#0D2636;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:13px;font-weight:700;color:#A78BFA;letter-spacing:.06em">04</span>
+<h3 style="margin:0;font-size:20px;font-weight:700;color:#FFFFFF">Saber o que falta e a numeração</h3>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#B4C3CC">Enxergar o que está acabando, por modelo e por número, antes de perder a venda.</p>
+</div>
+
+<div class="card" style="background:#0D2636;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:13px;font-weight:700;color:#A78BFA;letter-spacing:.06em">05</span>
+<h3 style="margin:0;font-size:20px;font-weight:700;color:#FFFFFF">Controlar as trocas</h3>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#B4C3CC">Trocas e condicionais rastreadas, sem perdas e sem divergência de estoque.</p>
+</div>
+
+<div class="card" style="background:#0D2636;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:13px;font-weight:700;color:#A78BFA;letter-spacing:.06em">06</span>
+<h3 style="margin:0;font-size:20px;font-weight:700;color:#FFFFFF">Transferir entre lojas da rede</h3>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#B4C3CC">Levar o par de uma loja para outra e vender mesmo quando a sua unidade não tem.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ORIGEM -->
+<section style="background:#F4F8FA;color:#0B1F2C;padding:96px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div style="flex:1 1 480px;min-width:0">
+<img loading="lazy" src="assets/sapati.webp" alt="Interior da Sapati, loja laboratório de calçados da SetaDigital" style="width:100%;height:auto;display:block;border-radius:20px;box-shadow:0 24px 60px rgba(11,31,44,.18)">
+</div>
+<div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<span style="font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#7C3AED">Feito por quem vive o balcão</span>
+<h2 class="h2" style="margin:0;font-size:42px;line-height:1.12;font-weight:800;letter-spacing:-0.02em">O Seta nasceu dentro de uma loja de calçados.</h2>
+<p style="margin:0;font-size:18px;line-height:1.6;color:#33454F">A Sapati, Sapataria Inteligente, foi a primeira loja laboratório de calçados do Brasil, fundada pela SetaDigital. Durante 4 anos a equipe sentiu na pele as dores do lojista: testou tecnologias, validou processos e treinou pessoas.</p>
+<p style="margin:0;font-size:18px;line-height:1.6;color:#33454F">O resultado é um sistema que entende grade, numeração, troca e crediário porque foi construído no meio deles.</p>
+<a href="#demo" class="btn" style="align-self:flex-start;background:#0B1F2C;color:#FFFFFF;text-decoration:none;font-weight:700;padding:16px 28px;border-radius:12px;min-height:44px;display:inline-flex;align-items:center;gap:10px">Quero conhecer<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+</section>
+
+<!-- SOLUÇÕES (abas) -->
+<section id="solucoes" style="padding:96px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:16px;max-width:780px">
+<span style="font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#22D3EE">Uma plataforma, a loja inteira</span>
+<h2 class="h2" style="margin:0;font-size:42px;line-height:1.12;font-weight:800;color:#FFFFFF;letter-spacing:-0.02em">Do pedido ao fornecedor até o pós-venda, tudo conectado.</h2>
+<p style="margin:0;font-size:18px;line-height:1.6;color:#B4C3CC">Escolha uma área e veja como o SetaDigital funciona na prática.</p>
+</div>
+<div role="tablist" aria-label="Áreas da plataforma" style="display:flex;flex-wrap:wrap;gap:10px">
+<button type="button" role="tab" class="tabbtn is-on" data-tab="0" aria-selected="true">Compras &amp; Giro</button>
+<button type="button" role="tab" class="tabbtn" data-tab="1" aria-selected="false">Estoque por grade</button>
+<button type="button" role="tab" class="tabbtn" data-tab="2" aria-selected="false">PDV &amp; Vendas</button>
+<button type="button" role="tab" class="tabbtn" data-tab="3" aria-selected="false">Financeiro &amp; Crediário</button>
+<button type="button" role="tab" class="tabbtn" data-tab="4" aria-selected="false">CRM &amp; Fidelidade</button>
+<button type="button" role="tab" class="tabbtn" data-tab="5" aria-selected="false">Digital &amp; Marketplaces</button>
+
+</div>
+<div style="background:#0D2636;border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:40px;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
+<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:18px">
+<span id="modKicker" style="font-size:14px;font-weight:700;color:#A78BFA;letter-spacing:.06em;text-transform:uppercase">Compras &amp; Abastecimento</span>
+<h3 style="margin:0;font-size:32px;line-height:1.15;font-weight:800;color:#FFFFFF" id="modTitle">Compre melhor. Planeje melhor.</h3>
+<p style="margin:0;font-size:17px;line-height:1.6;color:#B4C3CC" id="modDesc">O Acelerador de Giro reúne falteiro, curva ABC, cobertura e análise de giro para você decidir compra, reposição e distribuição entre lojas com segurança.</p>
+<ul id="modBullets" style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px">
+<li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#E6EEF3"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><path d="M20 6 9 17l-5-5"></path></svg>Falteiro aponta produtos com risco de ruptura</li><li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#E6EEF3"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><path d="M20 6 9 17l-5-5"></path></svg>Curva ABC e análise de giro por grade</li><li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#E6EEF3"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><path d="M20 6 9 17l-5-5"></path></svg>Cobertura de estoque em dias disponíveis</li><li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#E6EEF3"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><path d="M20 6 9 17l-5-5"></path></svg>Do pedido ao fornecedor até a entrada automática no estoque</li>
+</ul>
+</div>
+<div style="flex:1 1 440px;min-width:0;display:flex;justify-content:center">
+<img id="modImg" src="assets/acelerador-giro.webp" alt="Tela do Acelerador de Giro de Estoques" style="width:100%;max-width:560px;max-height:460px;object-fit:contain;height:auto;display:block;border-radius:16px">
+</div>
+</div>
+</div>
+</section>
+
+<!-- SETA IA -->
+<section id="seta-ia" style="background:#0B2233;padding:96px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<span style="align-self:flex-start;background:#7C3AED;color:#FFFFFF;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;letter-spacing:.04em">SETA IA</span>
+<h2 class="h2" style="margin:0;font-size:42px;line-height:1.12;font-weight:800;color:#FFFFFF;letter-spacing:-0.02em">Pergunte. Entenda. Decida.</h2>
+<p style="margin:0;font-size:18px;line-height:1.6;color:#B4C3CC">Faça perguntas sobre vendas, estoque e financeiro como se estivesse conversando com alguém da equipe. O Seta IA consulta os dados do seu ERP em tempo real e devolve a resposta em tabela ou gráfico, sem exportar planilha.</p>
+<div style="display:flex;flex-direction:column;gap:10px">
+<span style="font-size:14px;font-weight:600;color:#8FA3AF">Toque numa pergunta para ver a resposta:</span>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<button type="button" class="iachip is-on" data-scene="0" aria-pressed="true">Qual loja teve melhor desempenho ontem?</button>
+<button type="button" class="iachip" data-scene="1" aria-pressed="false">Quais produtos têm menor giro?</button>
+<button type="button" class="iachip" data-scene="2" aria-pressed="false">Quanto tenho a receber nos próximos dias?</button>
+
+</div>
+</div>
+<p style="margin:0;display:flex;gap:10px;align-items:center;font-size:15px;color:#C9D6DE"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4ADE80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg><span><strong style="color:#FFFFFF">Novidade:</strong> use o Seta IA direto no seu WhatsApp.</span></p>
+</div>
+
+<!-- CHAT ANIMADO -->
+<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;align-items:center;gap:10px">
+<div role="img" aria-label="Demonstração animada do Seta IA respondendo perguntas sobre vendas, estoque e financeiro" style="width:100%;max-width:420px;background:#FFFFFF;color:#111827;border-radius:24px;box-shadow:0 30px 80px rgba(0,0,0,.45);overflow:hidden;display:flex;flex-direction:column">
+<div style="display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid #EEF0F4">
+<span style="width:42px;height:42px;border-radius:999px;background:#6D28D9;display:flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"></path><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"></path></svg></span>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:17px;font-weight:700">Seta IA</span><span style="font-size:13px;color:#4B5563;display:flex;align-items:center;gap:6px"><span style="width:8px;height:8px;border-radius:999px;background:#16A34A"></span>Online</span></div>
+</div>
+<div id="iaMsgs" style="height:440px;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;background:#F7F7FB;overflow:hidden"></div>
+<div style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-top:1px solid #EEF0F4">
+<span style="flex:1;min-height:44px;border:1px solid #E5E7EB;border-radius:12px;padding:0 14px;display:flex;align-items:center;font-size:14px;color:#6B7280"><span id="iaInput">Faça uma pergunta sobre suas vendas...</span><span class="iacaret" aria-hidden="true"></span></span>
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="#6D28D9"><path d="M3 20.5 21 12 3 3.5l2.5 7L15 12l-9.5 1.5z"></path></svg>
+</div>
+</div>
+<span style="font-size:12px;color:#8FA3AF">Dados ilustrativos para demonstração.</span>
+</div>
+</div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section style="padding:96px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+<h2 class="h2" style="margin:0;font-size:42px;line-height:1.12;font-weight:800;color:#FFFFFF;letter-spacing:-0.02em;max-width:760px">O que muda na sua operação</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
+<div style="display:flex;gap:16px;align-items:flex-start;padding:24px;border-radius:16px;background:#0D2636;border:1px solid rgba(255,255,255,.08)">
+<span style="flex:none;width:44px;height:44px;border-radius:12px;background:rgba(34,211,238,.14);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"></path><path d="M14 7h7v7"></path></svg></span>
+<div style="display:flex;flex-direction:column;gap:6px"><h3 style="margin:0;font-size:18px;font-weight:700;color:#FFFFFF">Estoque equilibrado</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#B4C3CC">Grade certa em cada loja, com menos sobra e menos falta.</p></div>
+</div>
+<div style="display:flex;gap:16px;align-items:flex-start;padding:24px;border-radius:16px;background:#0D2636;border:1px solid rgba(255,255,255,.08)">
+<span style="flex:none;width:44px;height:44px;border-radius:12px;background:rgba(34,211,238,.14);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"></path><path d="M14 7h7v7"></path></svg></span>
+<div style="display:flex;flex-direction:column;gap:6px"><h3 style="margin:0;font-size:18px;font-weight:700;color:#FFFFFF">Compras mais assertivas</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#B4C3CC">Indicadores de giro e cobertura guiando cada pedido.</p></div>
+</div>
+<div style="display:flex;gap:16px;align-items:flex-start;padding:24px;border-radius:16px;background:#0D2636;border:1px solid rgba(255,255,255,.08)">
+<span style="flex:none;width:44px;height:44px;border-radius:12px;background:rgba(34,211,238,.14);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"></path><path d="M14 7h7v7"></path></svg></span>
+<div style="display:flex;flex-direction:column;gap:6px"><h3 style="margin:0;font-size:18px;font-weight:700;color:#FFFFFF">Velocidade no atendimento</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#B4C3CC">Caixa rápido, pré-venda no salão e menos fila.</p></div>
+</div>
+<div style="display:flex;gap:16px;align-items:flex-start;padding:24px;border-radius:16px;background:#0D2636;border:1px solid rgba(255,255,255,.08)">
+<span style="flex:none;width:44px;height:44px;border-radius:12px;background:rgba(34,211,238,.14);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"></path><path d="M14 7h7v7"></path></svg></span>
+<div style="display:flex;flex-direction:column;gap:6px"><h3 style="margin:0;font-size:18px;font-weight:700;color:#FFFFFF">Sistema fácil de usar</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#B4C3CC">Chegou colaborador novo? Ele aprende rapidinho e garante que nada fique fora do sistema.</p></div>
+</div>
+<div style="display:flex;gap:16px;align-items:flex-start;padding:24px;border-radius:16px;background:#0D2636;border:1px solid rgba(255,255,255,.08)">
+<span style="flex:none;width:44px;height:44px;border-radius:12px;background:rgba(34,211,238,.14);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"></path><path d="M14 7h7v7"></path></svg></span>
+<div style="display:flex;flex-direction:column;gap:6px"><h3 style="margin:0;font-size:18px;font-weight:700;color:#FFFFFF">Informações confiáveis</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#B4C3CC">Mais de 30 relatórios e app de gestão no celular.</p></div>
+</div>
+<div style="display:flex;gap:16px;align-items:flex-start;padding:24px;border-radius:16px;background:#0D2636;border:1px solid rgba(255,255,255,.08)">
+<span style="flex:none;width:44px;height:44px;border-radius:12px;background:rgba(34,211,238,.14);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"></path><path d="M14 7h7v7"></path></svg></span>
+<div style="display:flex;flex-direction:column;gap:6px"><h3 style="margin:0;font-size:18px;font-weight:700;color:#FFFFFF">Escala para crescer</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#B4C3CC">Novos recursos ativados sem trocar de plataforma.</p></div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section style="background:#F4F8FA;color:#0B1F2C;padding:96px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:16px;max-width:760px">
+<span style="font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#7C3AED">Como funciona para contratar</span>
+<h2 class="h2" style="margin:0;font-size:42px;line-height:1.12;font-weight:800;letter-spacing:-0.02em">Do primeiro contato à loja rodando, com especialista ao seu lado.</h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px">
+<div style="background:#FFFFFF;border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 30px rgba(11,31,44,.06)"><span style="width:48px;height:48px;border-radius:999px;background:#0B1F2C;color:#22D3EE;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center">1</span><h3 style="margin:0;font-size:20px;font-weight:700">Conte sobre sua loja</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#33454F">Preencha o formulário. Leva menos de um minuto.</p></div>
+<div style="background:#FFFFFF;border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 30px rgba(11,31,44,.06)"><span style="width:48px;height:48px;border-radius:999px;background:#0B1F2C;color:#22D3EE;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center">2</span><h3 style="margin:0;font-size:20px;font-weight:700">Demonstração sob medida</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#33454F">Um consultor da Megasult mostra o Seta com foco nas dores da sua loja.</p></div>
+<div style="background:#FFFFFF;border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 30px rgba(11,31,44,.06)"><span style="width:48px;height:48px;border-radius:999px;background:#0B1F2C;color:#22D3EE;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center">3</span><h3 style="margin:0;font-size:20px;font-weight:700">Implantação com a Megasult</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#33454F">Equipe local no Paraná e em Santa Catarina, com plano do tamanho da sua operação, da Loja Mini ao Magazine.</p></div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="padding:96px 24px">
+<div style="max-width:880px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
+<h2 class="h2" style="margin:0;font-size:42px;line-height:1.12;font-weight:800;color:#FFFFFF;letter-spacing:-0.02em">Dúvidas frequentes</h2>
+<div style="display:flex;flex-direction:column;gap:12px">
+<details class="faq" open><summary>O SetaDigital atende redes com várias lojas?<span class="faqicon" aria-hidden="true"></span></summary><p>Sim. Há planos da Loja Mini ao Magazine, com estoque integrado entre unidades, transferências e a Prateleira Infinita para vender o que está em outra loja da rede.</p></details>
+<details class="faq"><summary>Funciona com as maquininhas que eu já uso?<span class="faqicon" aria-hidden="true"></span></summary><p>Sim. O POS Connect e o TEF integram as principais adquirentes homologadas, como Cielo, Rede, Stone, GetNet, PagBank, Banrisul e SafraPay, sem trocar de equipamento.</p></details>
+<details class="faq"><summary>Integra com e-commerce e marketplaces?<span class="faqicon" aria-hidden="true"></span></summary><p>Sim. Produtos, estoque e pedidos sincronizam com o e-commerce pelo Conector Maker e com mais de 70 marketplaces pelo Plugg.To.</p></details>
+<details class="faq"><summary>Emite nota fiscal e gera as obrigações fiscais?<span class="faqicon" aria-hidden="true"></span></summary><p>Sim. O Emissor Fiscal emite NFC-e e NF-e, guarda os documentos em nuvem por até 5 anos e o ERP gera os arquivos como SPED para a contabilidade.</p></details>
+<details class="faq"><summary>Como é a implantação com a Megasult?<span class="faqicon" aria-hidden="true"></span></summary><p>A Megasult é franquia autorizada Linx e TOTVS há mais de 30 anos, com unidades em Curitiba, Londrina, Cascavel e Maringá. A implantação é feita pela equipe local, com horas dedicadas conforme o porte da sua operação e acompanhamento depois da virada, conforme o plano contratado.</p></details>
+<details class="faq"><summary>O Seta atende crediário?<span class="faqicon" aria-hidden="true"></span></summary><p>Sim, e é líder nisso. O Seta tem crediário próprio completo: limite por cliente, Credit Score, biometria facial contra fraudes, cobrança automática por SMS e WhatsApp e acompanhamento da inadimplência em tempo real.</p></details>
+<details class="faq"><summary>Preciso de servidor na loja?<span class="faqicon" aria-hidden="true"></span></summary><p>Não necessariamente. O SetaERP pode ser hospedado na nuvem, com acesso remoto, backup automático e disponibilidade 24 horas.</p></details>
+
+</div>
+</div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final" style="padding:112px 24px">
+<div style="max-width:880px;margin:0 auto;display:flex;flex-direction:column;gap:24px;align-items:center;text-align:center">
+<h2 class="h2" style="margin:0;font-size:48px;line-height:1.1;font-weight:800;color:#FFFFFF;letter-spacing:-0.02em">O futuro da sua loja começa com uma conversa.</h2>
+<p style="margin:0;font-size:19px;line-height:1.6;color:#C9D6DE;max-width:640px">Junte-se às mais de 4.400 lojas que já tomam decisões de compra, estoque e venda com o SetaDigital.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center">
+<a href="#demo" class="btn" style="background:#22D3EE;color:#06131D;text-decoration:none;font-weight:800;font-size:18px;padding:20px 36px;border-radius:14px;min-height:56px;display:inline-flex;align-items:center;gap:12px">Agendar minha demonstração<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a href="https://wa.me/5541991491161?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Megasult%20e%20quero%20conhecer%20o%20Seta." target="_blank" rel="noopener" class="js-wa btn" data-origem="cta-final" style="background:#25D366;color:#06131D;text-decoration:none;font-weight:800;font-size:18px;padding:20px 32px;border-radius:14px;min-height:56px;display:inline-flex;align-items:center;gap:12px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"></path></svg>Falar no WhatsApp</a>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="border-top:1px solid rgba(255,255,255,.08);padding:32px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center">
+<div style="display:flex;align-items:center;gap:16px"><img loading="lazy" src="assets/logo-megasult.png" alt="Megasult" style="height:24px;width:auto;display:block"><span style="font-size:14px;color:#8FA3AF">Franquia autorizada Linx e TOTVS</span></div>
+<p style="margin:0;font-size:14px;color:#8FA3AF">© 2026 Megasult. Atendimento no Paraná e em Santa Catarina.</p>
+</div>
+</footer>
+
+<a href="https://wa.me/5541991491161?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Megasult%20e%20quero%20conhecer%20o%20Seta." target="_blank" rel="noopener" class="js-wa wafloat" data-origem="flutuante" aria-label="Falar com a Megasult no WhatsApp" style="position:fixed;right:20px;bottom:20px;z-index:50;width:60px;height:60px;border-radius:999px;background:#25D366;color:#FFFFFF;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.35)"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"></path></svg></a>
+
+</div>
+<script>
+(function () {
+  // ---------- Abas de soluções ----------
+  var MODS = [{"label": "Compras & Giro", "kicker": "Compras & Abastecimento", "title": "Compre melhor. Planeje melhor.", "desc": "O Acelerador de Giro reúne falteiro, curva ABC, cobertura e análise de giro para você decidir compra, reposição e distribuição entre lojas com segurança.", "bullets": ["Falteiro aponta produtos com risco de ruptura", "Curva ABC e análise de giro por grade", "Cobertura de estoque em dias disponíveis", "Do pedido ao fornecedor até a entrada automática no estoque"], "img": "assets/acelerador-giro.webp", "alt": "Tela do Acelerador de Giro de Estoques", "maxw": "560px"}, {"label": "Estoque por grade", "kicker": "Estoque & Inventário", "title": "O estoque certo, no lugar certo.", "desc": "Controle grades e numerações, distribua produtos entre lojas e mantenha o estoque físico, operacional e fiscal alinhados.", "bullets": ["Menos ruptura de grade, mais tamanhos para vender", "Prateleira Infinita: venda o que está em outra loja da rede", "Inventário e conferência pelo celular com o Coletor", "Rastreabilidade completa de cada movimentação"], "img": "assets/estoque-3d.webp", "alt": "Ilustração de estoque organizado por grades", "maxw": "560px"}, {"label": "PDV & Vendas", "kicker": "Operação de loja", "title": "Mais agilidade para vender, menos esforço para operar.", "desc": "PDV e retaguarda em uma única aplicação: a rapidez do software local com a segurança e a escala da nuvem.", "bullets": ["Caixa Fácil: venda finalizada em menos de 20 segundos", "Pré-venda Mobile e PDV Smart POS no salão de vendas", "Venda Condicional com controle de itens enviados", "TEF e POS Connect com Cielo, Rede, Stone, GetNet e outras"], "img": "assets/smart-pos.webp", "alt": "Vendedor usando o PDV Mobile Smart POS", "maxw": "380px"}, {"label": "Financeiro & Crediário", "kicker": "Inteligência financeira", "title": "Controle o caixa e o crediário com segurança.", "desc": "Fluxo de caixa, DRE, contas a pagar e a receber e crediário próprio acompanhados em tempo real.", "bullets": ["Limites de crédito por cliente e Credit Score", "Biometria facial contra fraudes no crediário", "Cobrança automática por SMS e WhatsApp", "Conciliação de cartões, PIX e boletos"], "img": "assets/seta-crediario.gif", "alt": "Animação do SetaERP mostrando o fluxo do crediário, da busca do cliente até a cobrança pelo WhatsApp", "maxw": "560px"}, {"label": "CRM & Fidelidade", "kicker": "Relacionamento", "title": "Conquiste o cliente uma vez. Faça ele voltar sempre.", "desc": "Identifique os melhores clientes e fale com eles no momento certo, direto do ERP.", "bullets": ["Campanhas segmentadas por histórico, frequência e ticket", "SMS e WhatsApp disparados pelo SetaERP", "Programa de pontos e Clube de Créditos", "Cupons e ofertas para aniversariantes e VIPs"], "img": "assets/vendedora.webp", "alt": "Vendedora atendendo cliente pelo celular", "maxw": "560px"}, {"label": "Digital & Marketplaces", "kicker": "Expansão de vendas", "title": "Conecte a loja física ao digital.", "desc": "Catálogo, estoque e pedidos sincronizados entre loja, e-commerce e marketplaces em uma gestão centralizada.", "bullets": ["Smart Sales: vitrine e checkout integrados ao ERP", "Mais de 70 marketplaces com o Plugg.To", "Integração com e-commerce via Conector Maker", "APIs abertas e nuvem disponível 24 horas"], "img": "assets/smart-sales.webp", "alt": "Painel do Smart Sales com pedidos captados", "maxw": "560px"}];
+  var tabs = document.querySelectorAll('.tabbtn');
+  function esc(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML;}
+  var check = '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><path d="M20 6 9 17l-5-5"></path></svg>';
+  tabs.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var m = MODS[+b.getAttribute('data-tab')];
+      tabs.forEach(function (x) { x.classList.toggle('is-on', x === b); x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+      document.getElementById('modKicker').textContent = m.kicker;
+      document.getElementById('modTitle').textContent = m.title;
+      document.getElementById('modDesc').textContent = m.desc;
+      document.getElementById('modBullets').innerHTML = m.bullets.map(function (t) {
+        return '<li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#E6EEF3">' + check + esc(t) + '</li>';
+      }).join('');
+      var img = document.getElementById('modImg');
+      img.style.opacity = 0;
+      setTimeout(function () { img.src = m.img; img.alt = m.alt; img.style.opacity = 1; }, 150);
+    });
+  });
+  MODS.forEach(function (m) { var i = new Image(); i.src = m.img; }); // pré-carrega
+
+  // ---------- Chat animado do Seta IA ----------
+  var SCENES = [{"q": "Qual loja teve melhor desempenho ontem?", "title": "A loja Centro teve o melhor desempenho ontem.", "bullets": ["Faturamento: R$ 45.780,00", "Tickets: 236", "Itens vendidos: 1.124", "Conversão: 32%"], "chartTitle": "Faturamento por loja · ontem", "bars": [["Loja Centro", "R$ 45.780", 100], ["Loja Norte", "R$ 32.640", 71], ["Loja Sul", "R$ 28.910", 63], ["Loja Oeste", "R$ 24.150", 53]]}, {"q": "Quais produtos têm menor giro?", "title": "Estes modelos estão há mais de 90 dias com baixo giro.", "bullets": ["410 pares parados no estoque", "Sugestão: transferir entre lojas ou criar ação de venda"], "chartTitle": "Pares em estoque · baixo giro", "bars": [["Bota cano curto", "148 pares", 100], ["Sapatilha bico fino", "112 pares", 76], ["Tênis casual", "86 pares", 58], ["Sandália salto bloco", "64 pares", 43]]}, {"q": "Quanto tenho a receber nos próximos dias?", "title": "Você tem R$ 86.400,00 a receber nos próximos 7 dias.", "bullets": ["Crediário próprio: 132 parcelas", "18 parcelas em atraso para cobrar pelo WhatsApp"], "chartTitle": "A receber por forma · 7 dias", "bars": [["Cartão de crédito", "R$ 41.200", 100], ["Crediário", "R$ 27.900", 68], ["PIX e boleto", "R$ 17.300", 42]]}];
+  var COLORS = ['#6D28D9', '#8B5CF6', '#A78BFA', '#C4B5FD'];
+  var box = document.getElementById('iaMsgs');
+  var input = document.getElementById('iaInput');
+  var chips = document.querySelectorAll('.iachip');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var timers = [], cur = 0;
+  var PH = 'Faça uma pergunta sobre suas vendas...';
+  function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
+  function clear() { timers.forEach(clearTimeout); timers = []; }
+  function setChip(i) { chips.forEach(function (c, k) { c.classList.toggle('is-on', k === i); c.setAttribute('aria-pressed', k === i ? 'true' : 'false'); }); }
+  function qHtml(q) { return '<div style="align-self:flex-end;max-width:80%;background:#6D28D9;color:#FFFFFF;font-size:15px;line-height:1.4;padding:12px 14px;border-radius:16px 16px 4px 16px">' + esc(q) + '</div>'; }
+  var DOTS = '<div class="iadots" aria-hidden="true" style="align-self:flex-start;background:#FFFFFF;border-radius:16px;padding:14px 16px;display:flex;gap:6px;box-shadow:0 2px 8px rgba(17,24,39,.06)"><span></span><span></span><span></span></div>';
+  function aHtml(sc) {
+    return '<div class="iafade" style="align-self:flex-start;max-width:88%;background:#FFFFFF;border-radius:16px 16px 16px 4px;padding:14px 16px;box-shadow:0 2px 8px rgba(17,24,39,.06);display:flex;flex-direction:column;gap:8px">' +
+      '<span style="font-size:15px;font-weight:700;line-height:1.35">' + esc(sc.title) + '</span>' +
+      '<ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px;font-size:14px;color:#374151">' + sc.bullets.map(function (b) { return '<li>' + esc(b) + '</li>'; }).join('') + '</ul></div>' +
+      '<div class="iafade" style="background:#FFFFFF;border-radius:16px;padding:14px 16px;box-shadow:0 2px 8px rgba(17,24,39,.06);display:flex;flex-direction:column;gap:10px">' +
+      '<span style="font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#111827">' + esc(sc.chartTitle) + '</span>' +
+      sc.bars.map(function (b, i) {
+        return '<div style="display:grid;grid-template-columns:112px minmax(0,1fr) 76px;gap:8px;align-items:center;font-size:13px">' +
+          '<span style="color:#374151;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">' + esc(b[0]) + '</span>' +
+          '<span style="height:16px;background:#EEF0F4;border-radius:4px;overflow:hidden;display:block"><span class="iabar" data-w="' + b[2] + '%" style="display:block;height:100%;border-radius:4px;background:' + COLORS[i] + ';width:0"></span></span>' +
+          '<span style="font-weight:700;text-align:right;color:#111827">' + esc(b[1]) + '</span></div>';
+      }).join('') + '</div>';
+  }
+  function grow() { box.querySelectorAll('.iabar').forEach(function (b) { b.style.width = b.getAttribute('data-w'); }); }
+  function play(i) {
+    clear(); cur = i; setChip(i);
+    var sc = SCENES[i];
+    if (reduce) { box.innerHTML = qHtml(sc.q) + aHtml(sc); input.textContent = PH; grow(); return; }
+    box.innerHTML = ''; input.textContent = ''; input.style.color = '#111827';
+    var n = 0;
+    (function type() {
+      if (n <= sc.q.length) { input.textContent = sc.q.slice(0, n); n++; later(type, 55); return; }
+      later(function () {
+        input.textContent = PH; input.style.color = '';
+        box.innerHTML = qHtml(sc.q);
+        later(function () {
+          box.innerHTML = qHtml(sc.q) + DOTS;
+          later(function () {
+            box.innerHTML = qHtml(sc.q) + aHtml(sc);
+            later(grow, 80);
+            later(function () { play((cur + 1) % SCENES.length); }, 6600);
+          }, 1300);
+        }, 350);
+      }, 150);
+    })();
+  }
+  chips.forEach(function (c) { c.addEventListener('click', function () { play(+c.getAttribute('data-scene')); }); });
+  // Só começa quando a seção aparece na tela
+  var started = false, sec = document.getElementById('seta-ia');
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es, o) { if (es[0].isIntersecting && !started) { started = true; play(0); o.disconnect(); } }, { threshold: .25 }).observe(sec);
+  } else { play(0); }
+})();
+</script>
+<script>
+(function () {
+  // Mesma URL do App da Web usada na LP da Megasult (termina em /exec)
+  var SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxYaP0SrO7VQxck5mTtflmPbL_OMZ2cD2TjkVxczkETG0LD0AIvnSGZGFExTA-f4sRn/exec';
+  var ORIGEM = 'LP Seta - formulário';
+
+  var form = document.getElementById('formLead');
+  var ok = document.getElementById('leadOk');
+  if (!form) return;
+  var campoLoja = form.elements.loja;
+  var campoCnpj = form.elements.cnpj;
+  var campoZap = form.elements.whatsapp;
+  var botao = form.querySelector('[type="submit"]');
+  var textoBotao = botao ? botao.innerHTML : '';
+
+  function soDigitos(v) { return String(v || '').replace(/\D/g, ''); }
+
+  function addErro(campo, msg) {
+    var span = document.createElement('span');
+    span.className = 'lead-erro';
+    span.textContent = msg;
+    campo.parentNode.appendChild(span);
+    campo.addEventListener('input', function () { campo.parentNode.classList.remove('lead-invalido'); });
+  }
+  addErro(campoLoja, 'Informe o nome da loja.');
+  addErro(campoCnpj, 'CNPJ inválido. Confira os números.');
+  addErro(campoZap, 'Informe um WhatsApp com DDD.');
+
+  // Máscaras
+  campoCnpj.addEventListener('input', function () {
+    var d = soDigitos(campoCnpj.value).slice(0, 14), f = d;
+    if (d.length > 2) f = d.slice(0, 2) + '.' + d.slice(2);
+    if (d.length > 5) f = f.slice(0, 6) + '.' + d.slice(5);
+    if (d.length > 8) f = f.slice(0, 10) + '/' + d.slice(8);
+    if (d.length > 12) f = f.slice(0, 15) + '-' + d.slice(12);
+    campoCnpj.value = f;
+  });
+  campoZap.addEventListener('input', function () {
+    var d = soDigitos(campoZap.value).slice(0, 11), f = d;
+    if (d.length > 2) f = '(' + d.slice(0, 2) + ') ' + d.slice(2);
+    if (d.length > 6) f = '(' + d.slice(0, 2) + ') ' + d.slice(2, d.length - 4) + '-' + d.slice(d.length - 4);
+    campoZap.value = f;
+  });
+
+  // Validação dos dígitos verificadores do CNPJ
+  function cnpjValido(c) {
+    c = soDigitos(c);
+    if (c.length !== 14 || /^(\d)\1+$/.test(c)) return false;
+    function dv(base) {
+      var pesos = base.length === 12 ? [5,4,3,2,9,8,7,6,5,4,3,2] : [6,5,4,3,2,9,8,7,6,5,4,3,2];
+      var soma = 0;
+      for (var i = 0; i < base.length; i++) soma += Number(base[i]) * pesos[i];
+      var r = soma % 11;
+      return r < 2 ? 0 : 11 - r;
+    }
+    var d1 = dv(c.slice(0, 12));
+    var d2 = dv(c.slice(0, 12) + d1);
+    return c.slice(12) === String(d1) + String(d2);
+  }
+
+  function marcar(campo) { campo.parentNode.classList.add('lead-invalido'); }
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    if (form.elements.website && form.elements.website.value) return; // robô
+
+    var erro = null;
+    if (!campoLoja.value.trim()) { marcar(campoLoja); erro = erro || campoLoja; }
+    if (!cnpjValido(campoCnpj.value)) { marcar(campoCnpj); erro = erro || campoCnpj; }
+    var zap = soDigitos(campoZap.value);
+    if (zap.length < 10 || zap.length > 11) { marcar(campoZap); erro = erro || campoZap; }
+    if (erro) { erro.focus(); return; }
+
+    var dados = {
+      loja: campoLoja.value.trim(),
+      cnpj: soDigitos(campoCnpj.value),
+      whatsapp: zap,
+      origem: ORIGEM,
+      pagina: location.href // inclui UTMs e gclid da URL
+    };
+
+    if (botao) { botao.disabled = true; botao.textContent = 'Enviando...'; }
+
+    // text/plain evita bloqueio de CORS; o Apps Script lê com JSON.parse(e.postData.contents)
+    fetch(SCRIPT_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(dados)
+    })
+      .catch(function () {})
+      .then(function () {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: 'lead_seta', origem: ORIGEM });
+        if (typeof gtag === 'function') gtag('event', 'lead_seta', { origem: ORIGEM });
+        form.reset();
+        form.hidden = true;
+        if (ok) ok.hidden = false;
+        if (botao) { botao.disabled = false; botao.innerHTML = textoBotao; }
+      });
+  });
+
+  // Cliques no WhatsApp
+  document.querySelectorAll('.js-wa').forEach(function (el) {
+    el.addEventListener('click', function () {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'clique_whatsapp', origem: el.getAttribute('data-origem') || '' });
+      if (typeof gtag === 'function') gtag('event', 'clique_whatsapp', { origem: el.getAttribute('data-origem') || '' });
+    });
+  });
+})();
+</script>
+</body>
+</html>
